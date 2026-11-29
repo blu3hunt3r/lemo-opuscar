@@ -1,0 +1,35 @@
+THE PIG WAR — credits for third-party material used in the film
+
+Everything you see was drawn by this project's own Python code: no image or video
+generators, no stock art, no photographs.
+
+VOICE
+  Narration and Admiral Baynes's line: Kokoro-82M text-to-speech (hexgrad), run
+  offline through kokoro-onnx. Voices af_heart (narrator) and bm_george (Baynes).
+  Model and voices: Apache License 2.0.
+  Speech-to-text check and word timings: faster-whisper (MIT) with the Whisper
+  base.en model (OpenAI, MIT).
+
+MUSIC (original score, played on sampled instruments)
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios /
+  Sam Gossner), Versilian Community Sample Library (Versilian Studios).
+  Instruments: piccolo, flute, bassoon, horn, trumpet, muted trumpet, trombone,
+  tuba, violins and cellos pizzicato, snare, bass drum, timpani, crash cymbals,
+  glockenspiel, xylophone, woodblock, triangle, tubular bells, bowed vibraphone.
+
+SOUND EFFECTS
+  Synthesised in code (numpy/scipy). Some use the CC0 percussion samples above.
+
+FONT
+  Alfa Slab One, by José María Solé (the Alfa Slab One Project Authors).
+  SIL Open Font License 1.1. The licence is in fonts/OFL-AlfaSlabOne.txt.
+
+TOOLS
+  Lemo-Opuscar core tools (MIT licence): sampler, procedural effects helpers,
+  speech check, SRT writer. Also librsvg / rsvg-convert (LGPL), FFmpeg (LGPL/GPL),
+  Python, NumPy, SciPy, Pillow, soundfile.
+
+FACTS
+  Historical sources for every claim are listed in FACTS.md: US National Park
+  Service (San Juan Island NHP), HistoryLink.org, Smithsonian Magazine, Dictionary
+  of Canadian Biography, The Canadian Encyclopedia, history.state.gov.

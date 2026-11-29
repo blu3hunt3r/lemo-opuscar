@@ -1,0 +1,156 @@
+[
+ {
+  "id": "L01",
+  "text": "Two empires are about to go to war. Over a pig.",
+  "voice": "af_heart",
+  "speed": 1.22
+ },
+ {
+  "id": "L02",
+  "text": "June, eighteen fifty-nine. San Juan Island. Britain and America both claim it.",
+  "voice": "af_heart",
+  "speed": 1.32,
+  "asr": "June 1859. San Juan Island. Britain and America both claim it."
+ },
+ {
+  "id": "L03",
+  "text": "Lyman Cutlar, an American settler, wants one thing: his potato patch.",
+  "voice": "af_heart",
+  "speed": 1.32,
+  "asr": "Lyman Cutler and American settler wants one thing: his potato patch."
+ },
+ {
+  "id": "L04",
+  "text": "But a black pig keeps digging it up.",
+  "voice": "af_heart",
+  "speed": 1.3
+ },
+ {
+  "id": "L05",
+  "text": "The pig belongs to the British farm next door, managed by Charles Griffin.",
+  "voice": "af_heart",
+  "speed": 1.34
+ },
+ {
+  "id": "L06",
+  "text": "One morning, Cutlar loses it. He shoots the pig.",
+  "voice": "af_heart",
+  "speed": 1.28,
+  "asr": "One morning, Cutler loses it. He shoots the pig."
+ },
+ {
+  "id": "L07",
+  "text": "He offers to pay. Griffin wants a hundred dollars.",
+  "voice": "af_heart",
+  "speed": 1.3,
+  "asr": "He offers to pay. Griffin wants $100."
+ },
+ {
+  "id": "L08",
+  "text": "Cutlar refuses. British officials threaten to arrest him.",
+  "voice": "af_heart",
+  "speed": 1.32,
+  "asr": "Cutler refuses. British officials threaten to arrest him."
+ },
+ {
+  "id": "L09",
+  "text": "So the Americans send soldiers.",
+  "voice": "af_heart",
+  "speed": 1.3
+ },
+ {
+  "id": "L10",
+  "text": "Captain George Pickett lands with sixty-four men.",
+  "voice": "af_heart",
+  "speed": 1.3
+ },
+ {
+  "id": "L11",
+  "text": "Britain answers with warships.",
+  "voice": "af_heart",
+  "speed": 1.28
+ },
+ {
+  "id": "L12",
+  "text": "By late August: four hundred sixty-one Americans. Fourteen cannons.",
+  "voice": "af_heart",
+  "speed": 1.24,
+  "asr": "By late August, 461 Americans. 14 cannons."
+ },
+ {
+  "id": "L13",
+  "text": "Against them: five warships, and over two thousand British troops.",
+  "voice": "af_heart",
+  "speed": 1.34
+ },
+ {
+  "id": "L14",
+  "text": "Everyone waits for one order.",
+  "voice": "af_heart",
+  "speed": 1.12
+ },
+ {
+  "id": "L15",
+  "text": "The governor wants the marines to land.",
+  "voice": "af_heart",
+  "speed": 1.28
+ },
+ {
+  "id": "L16",
+  "text": "But Admiral Robert Baynes looks at the island, and refuses.",
+  "voice": "af_heart",
+  "speed": 1.22,
+  "asr": "But Admiral Robert Baines looks at the island, and refuses."
+ },
+ {
+  "id": "L17",
+  "text": "I will not involve two great nations in a war over a squabble about a pig.",
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ {
+  "id": "L18",
+  "text": "Not one shot is fired.",
+  "voice": "af_heart",
+  "speed": 1.18
+ },
+ {
+  "id": "L19",
+  "text": "Instead, both armies stay. For twelve years.",
+  "voice": "af_heart",
+  "speed": 1.26
+ },
+ {
+  "id": "L20",
+  "text": "They share Christmas, the Fourth of July, and the Queen's birthday.",
+  "voice": "af_heart",
+  "speed": 1.32,
+  "asr": "They share Christmas, the 4th of July, and the Queen's birthday."
+ },
+ {
+  "id": "L21",
+  "text": "They run sack races. They throw dances.",
+  "voice": "af_heart",
+  "speed": 1.3
+ },
+ {
+  "id": "L22",
+  "text": "In eighteen seventy-two, the German Kaiser is asked to settle it. He gives the islands to America.",
+  "voice": "af_heart",
+  "speed": 1.32,
+  "asr": "In 1872, the German Kaiser is asked to settle it. He gives the islands to America."
+ },
+ {
+  "id": "L23",
+  "text": "The British sail home.",
+  "voice": "af_heart",
+  "speed": 1.22,
+  "asr": "The British sale home."
+ },
+ {
+  "id": "L24",
+  "text": "The war's only casualty was the pig.",
+  "voice": "af_heart",
+  "speed": 1.08
+ }
+]
